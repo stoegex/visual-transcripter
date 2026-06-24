@@ -1,0 +1,10 @@
+google-genai
+python-dotenv
+pydantic
+customtkinter
+ollama
+Pillow
+torch
+transformers
+accelerate
+decord
